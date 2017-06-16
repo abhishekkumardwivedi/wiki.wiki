@@ -22,6 +22,31 @@ Look for message: ..` eth0 NIC Link is Up` ..
   
 And network is up. If host system can ping www.google.com then openWrt should also be. Test it.  
   
+
+### Access from remote system
+From virtual box network settings, change network type from NAT to Bridge.
+  
+In openWrt console  
+`# passwd`  
+`<set password>`  
+  
+By default, dropbear runs at port 22. Let's move dropbear to other port, 2200, and restart dropbear.
+
+`# vi /etc/config/dropbear`  
+`config dropbear`  
+`option PasswordAuth 'on'`  
+`option RootPasswordAuth 'on'`  
+`option Port '2200'`  
+  
+`/etc/init.d/dropbear restart`  
+Install ssh server  
+`opkg update`  
+`opkg install openssh-server`  
+  
+`/etc/init.d/sshd enable`  
+`/etc/init.d/sshd start`  
+
+
 ### References
 
 * https://wiki.openwrt.org/doc/uci/network
