@@ -21,5 +21,7 @@ Save it and,
 Look for message: ..` eth0 NIC Link is Up` ..  
   
 And network is up. If host system can ping www.google.com then openWrt should also be. Test it.  
+  
+### References
 
-
+* https://wiki.openwrt.org/doc/uci/network
