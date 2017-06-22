@@ -1,6 +1,6 @@
 # yocto-commands
 
-## Kernel commands
+### Kernel commands
 
 To build kernel. Based on kernel we are using:  
 `
@@ -44,7 +44,7 @@ To run kernel menuconfig.
 `  
 bitbake -c menuconfig linux-yocto  
 `  
-## Devshell
+### Devshell
   
 To run specific commands such as do_compile, for a target in openembedded environment, devshell could be used.  
 `  
@@ -62,7 +62,7 @@ make
 `  
 https://www.openembedded.org/wiki/Devshell  
   
-## To create customized config for kernel
+### To create customized config for kernel
 `  
 bitbake linux-yocto -c menuconfig  
 `  
@@ -83,7 +83,7 @@ Now, bitbaking linux-yocto will include these changes, once custom-layer is adde
   
 There had been issues where compilation doesn't work for 32 bit, x86, system. With the error,  
   
-### wic  
+### wic tool  
 We have created images for the target, bootloader, kernel, initramfs, rootfs, etc, not necessarily all but depends on target. Now we need to flash all these into a bootable medium, mmc, usb, etc. Ether we can flash or copy all seperately into the bootable medium or we can use `wic` tool provided by openembedded. Wic takes the target imaged built and create ready to `dd` image. wic has several options as well to customize file system, such as where to place bootloader into file system, where to place kernel, etc. Below is the simple command to create `dd`able image. For any customization, check wic help.  
   
 `  
