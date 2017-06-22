@@ -18,4 +18,4 @@ This is the file get effected during mode switch
 
 ### Wireless Config
 **Station - Repeater - AP**  
-![Wireless](https://github.com/abhishekkumardwivedi/wiki/blob/master/network_station_repeater_ap.png)
+![Wireless](https://github.com/abhishekkumardwivedi/wiki/blob/master/wireless_station_repeater_ap.png)
