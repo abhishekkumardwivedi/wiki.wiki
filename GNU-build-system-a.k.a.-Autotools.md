@@ -1,3 +1,3 @@
-# autogen.sh
-# configure
-# make
+#autogen.sh
+#configure
+#make
