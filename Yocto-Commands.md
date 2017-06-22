@@ -1,5 +1,3 @@
-# yocto-commands
-
 ### Kernel commands
 
 To build kernel. Based on kernel we are using:  
@@ -90,5 +88,5 @@ We have created images for the target, bootloader, kernel, initramfs, rootfs, et
 wic <taget image name> -e <bitbaked target name>  
 `  
   
-## References
+### References
 https://community.nxp.com/docs/DOC-100847  
