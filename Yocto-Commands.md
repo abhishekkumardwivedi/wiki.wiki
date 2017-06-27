@@ -57,9 +57,8 @@ Add whatever you want in bb file.
   
 `vi build/local.conf`  
   
-# kernel preference  
-PREFERRED_PROVIDER_virtual/kernel ?= "linux-imx"  
-PREFERRED_VERSION_linux-imx ?= "4.11%"  
+`PREFERRED_PROVIDER_virtual/kernel ?= "linux-imx"  `
+`PREFERRED_VERSION_linux-imx ?= "4.11%" ` 
   
 Once you are good with it you can merge build/local.conf to your target such as local.conf.sample or what ever name you have given.  
 
