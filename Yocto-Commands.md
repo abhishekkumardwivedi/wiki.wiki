@@ -1,4 +1,4 @@
-### Kernel commands
+### Commands
 
 To build kernel. Based on kernel we are using:  
 `
@@ -42,6 +42,27 @@ To run kernel menuconfig.
 `  
 bitbake -c menuconfig linux-yocto  
 `  
+
+### Add new kernel layer
+You should have or create kernel bb layer for having kernel source.  
+Once you have kernel source, add following in your local.conf file.  
+
+`PREFERRED_PROVIDER_virtual/kernel ?= "<bb_layer_name>"`  
+`PREFERRED_VERSION_<bb_layer_name> ?= "<version>"`  
+  
+E.g.  
+  
+`mkdir -p meta-imx/recipes-kernel/linux/linux-imx_4.11.bb`  
+Add whatever you want in bb file.  
+  
+`vi build/local.conf`  
+  
+# kernel preference  
+PREFERRED_PROVIDER_virtual/kernel ?= "linux-imx"  
+PREFERRED_VERSION_linux-imx ?= "4.11%"  
+  
+Once you are good with it you can merge build/local.conf to your target such as local.conf.sample or what ever name you have given.  
+
 ### Devshell
   
 To run specific commands such as do_compile, for a target in openembedded environment, devshell could be used.  
