@@ -18,3 +18,6 @@ To understand what exactly we do while training then try to understand creating 
 
 ### Object detection training
 Using [mobilenet](https://github.com/Zehaos/MobileNet) for object detection training.
+
+### Object detection training to find license plate
+Follow [this](https://github.com/loicmarie/hands-detection) to see, how to train and use model.
