@@ -21,3 +21,7 @@ Using [mobilenet](https://github.com/Zehaos/MobileNet) for object detection trai
 
 ### Object detection training to find license plate
 Follow [this](https://github.com/loicmarie/hands-detection) to see, how to train and use model.
+
+### Dashboard application
+
+[Node RESTful application](https://github.com/abhishekkumardwivedi/node-tutorial-2-restful-app) specifies the steps to build dashboard for receiving and updating camera events.
