@@ -13,7 +13,7 @@ To understand what exactly we do while training then try to understand creating 
 
 ### Approach in sequence
 1. Object detection(vehicle/car) 
-2. Object detection (number plate)
+2. Object detection (number plate)-> using [darkflow](https://github.com/thtrieu/darkflow) to create number plate model
 3. OCR (number)
 
 ### Object detection training
