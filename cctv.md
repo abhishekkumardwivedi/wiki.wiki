@@ -6,3 +6,7 @@ We can use inception model along with tesseract to read the number plate.
 
 ### What is this mess?  
 To understand what exactly we do while training then try to understand creating [yolo_pipeline.py](https://github.com/abhishekkumardwivedi/vehicle-detection/blob/master/yolo_pipeline.py)as starting point which will lead to many points to explore and a time saver. For understanding bit of theoretical clarity in minimum time, about what we actually do during DNN, [Deeplearning4j (D4J) for Android](https://deeplearning4j.org/android) give good insight. I really like the way D4J has explained many things such as in [neuralnet overview](https://deeplearning4j.org/neuralnet-overview)
+
+### Training graph and saving to protobuf (.pb)
+
+[Darkflow](https://github.com/thtrieu/darkflow) provides way to training new model with own datasets and saving created graph to protobuf file which can be then used in tensorflow based NN application.
