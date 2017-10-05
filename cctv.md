@@ -15,3 +15,6 @@ To understand what exactly we do while training then try to understand creating 
 1. Object detection(vehicle/car) 
 2. Object detection (number plate)
 3. OCR (number)
+
+### Object detection training
+Using [mobilenet](https://github.com/Zehaos/MobileNet) for object detection training.
