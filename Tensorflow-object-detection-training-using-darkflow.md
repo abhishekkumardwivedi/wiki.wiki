@@ -22,6 +22,10 @@ $ sudo pip install opencv-python  # Required by darkflow flow script
                                   # sudo permission might be needed.
 $ flow -h                         # this should not give error if all is good.
 ```
+Now everything is set to start training our model.
+
+### Creating own dataset
+We can either use ready available datasets or we can build our own dataset for our specific use case. In our use case we are building our own dataset. We will be building VOC dataset by using ImagNet utility. For this we need to have large number of images about 1000s in real scenario but here we will use about a hundred images as we are looking for specific class of object and that too very precise case this is to let us verify our 1st model after which we can expand it further. Check [this](https://github.com/tzutalin/labelImg) for creating own dataset. Basically by creating dataset we are taking all the images and showing object and its label. Link provides the GUI based tool to highlight the object and to label them in VOC format. Created VOC data set will be then transformed in tensorflow graph format which is protobuf(.pb).
 
 ### Begin with training on own datasets
 ```
