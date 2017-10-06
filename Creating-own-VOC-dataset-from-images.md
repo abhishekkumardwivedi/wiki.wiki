@@ -5,6 +5,7 @@
 ```
 sudo apt-get install pyqt5-dev-tools
 sudo pip3 install lxml
+git clone https://github.com/tzutalin/labelImg.git
 make qt5py3
 python3 labelImg.py
 ```
