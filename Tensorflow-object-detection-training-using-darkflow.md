@@ -18,4 +18,24 @@ $ pip install -e .                # Install it globally in dev mode
                                   # Installing other way should also be fine.
 $ sudo pip install opencv-python  # Required by darkflow flow script
                                   # sudo permission might be needed.
+$ flow -h                         # this should not give error if all is good.
+```
+
+### Begin with training on own datasets
+```
+$ cp cfg/tiny-yolo-4c.cfg cfg/tiny-yolo-npc.cfg
+$ vi cfg/tiny-yolo-npc.cfg  
+```
+```
+...
+[region]
+  ...
+  classes=1
+  ...
+...
+[convolutional]
+  ...
+  filters=30
+  ...
+...
 ```
