@@ -9,4 +9,5 @@ git clone https://github.com/tzutalin/labelImg.git
 cd labelImg
 make qt5py3
 python3 labelImg.py
+// set default annotation directory and label in beginning to speedup 
 ```
