@@ -2,6 +2,8 @@
 Do install tensorflow as mentioned in [tensorflow install](https://www.tensorflow.org/install/install_linux).  
 There are several way tensorflow environment could be used, I used _native pip_, with installed pip3, I was getting some errors later while running flow.
 ```
+// Try with sudo if getting error station permission denied.
+  
 $ sudo apt-get install python-pip python-dev  # have pip  
 $ pip install --upgrade pip  # better to have recent pip
 $ pip install tensorflow     # Python 3.n; CPU support (no GPU support)  
