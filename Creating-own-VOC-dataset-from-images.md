@@ -1,3 +1,10 @@
 ### Create annotation
 
-[Youtube image labeling and annotation](https://www.youtube.com/watch?v=p0nR2YsCY_U) shows quick way to annotate the image.
+[Youtube image labeling and annotation](https://www.youtube.com/watch?v=p0nR2YsCY_U) shows quick way to annotate the image. For this, let's install python based labelImg util.
+
+```
+sudo apt-get install pyqt5-dev-tools
+sudo pip3 install lxml
+make qt5py3
+python3 labelImg.py
+```
