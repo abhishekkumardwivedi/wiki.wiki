@@ -66,5 +66,6 @@ $ flow \
   --annotation train/Annotations \
   --dataset train/Images
 ```
-
+### Do all of the above in Google Cloud  
   
+Take install of google cloud and do all of the above training procedure at cloud at fraction of time taken. To create instance of google cloud refer [google cloud instructions](https://cloud.google.com/solutions/running-distributed-tensorflow-on-compute-engine).
