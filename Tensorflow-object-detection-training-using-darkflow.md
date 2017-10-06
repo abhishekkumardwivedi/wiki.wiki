@@ -17,5 +17,5 @@ $ cd darkflow
 $ pip install -e .                # Install it globally in dev mode
                                   # Installing other way should also be fine.
 $ sudo pip install opencv-python  # Required by darkflow flow script
-                                  #sudo permission might be needed.
+                                  # sudo permission might be needed.
 ```
