@@ -47,10 +47,10 @@ $ echo "licenseplate" > ./labels.txt
 $ cd bin && wget https://pjreddie.com/media/files/tiny-yolo-voc.weights && cd -  
 $ mkdir -p train/Annotations && mkdir train/Images
 $ flow \
-  --model cfg/tiny-yolo-lpc.cfg
-  --load bin/tiny-yolo-voc.weights 
-  --train 
-  --annotation train/Annotations 
+  --model cfg/tiny-yolo-lpc.cfg \
+  --load bin/tiny-yolo-voc.weights \
+  --train \
+  --annotation train/Annotations \
   --dataset train/Images
 ```
 
