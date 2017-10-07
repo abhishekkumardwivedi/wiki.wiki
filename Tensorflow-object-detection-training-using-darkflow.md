@@ -66,6 +66,9 @@ $ flow \
   --annotation train/Annotations \
   --dataset train/Images
 ```
+
+I did train with 70 images in Intel i7 system without GPU support and it took about 20 hours to complete the training and all four cores of my system were nearly 90% to 100% occupied throughout.  
+  
 ### Do all of the above in Google Cloud  
   
 Take install of google cloud and do all of the above training procedure at cloud at fraction of time taken. To create instance of google cloud refer [google cloud instructions](https://cloud.google.com/solutions/running-distributed-tensorflow-on-compute-engine).
