@@ -1,0 +1,1 @@
+[Nils article](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/) explains it very well to train it for YOLOv2. I am adding a bit more to transform into tensorflow protobuf.
