@@ -53,6 +53,8 @@ Once you have kernel source, add following in your local.conf file.
 E.g.  
   
 `mkdir -p meta-imx/recipes-kernel/linux/linux-imx_4.11.bb`  
+or better way to generate all necessary file using poky script  
+`scripts/yocto-layer create <new layer name>`
 Add whatever you want in bb file.  
   
 `vi build/local.conf`  
