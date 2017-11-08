@@ -42,7 +42,10 @@ To run kernel menuconfig.
 `  
 bitbake -c menuconfig linux-yocto  
 `  
-
+### Change kernel layer
+To change kernel layer in existing repo, such as in poky,
+download available layer file from https://github.com/openembedded/openembedded-core.git  
+Alternativelly, custom kernel could also be added as explained in next section.
 ### Add new kernel layer
 You should have or create kernel bb layer for having kernel source.  
 Once you have kernel source, add following in your local.conf file.  
